@@ -1,0 +1,27 @@
+#canvas1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+label {
+    font-family: 'poppins';
+    font-size: 24px;
+}
+
+select {
+     font-family: 'montserrat';
+     font-size: 18px;
+     border-radius: 10px;
+
+     
+}
+
+.controls {
+    position: absolute;
+    top: 5%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding-top: 30px;
+
+}
